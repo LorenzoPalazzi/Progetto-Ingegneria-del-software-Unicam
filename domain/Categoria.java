@@ -1,0 +1,3 @@
+public enum Categoria {
+    INCIDENTE, OSTACOLO, DISSESTO_STRADALE, ALTRO
+}
