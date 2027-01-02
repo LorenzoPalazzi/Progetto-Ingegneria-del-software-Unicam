@@ -21,4 +21,8 @@ public class Utente {
     public String getNome() { return nome; }
     public String getEmail() { return email; }
     public boolean isAttivo() { return attivo; }
+    public void setAttivo(boolean attivo) { this.attivo = attivo; }
+
+    @Override
+    public String toString() { return nome; }
 }

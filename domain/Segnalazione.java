@@ -4,10 +4,10 @@ public class Segnalazione {
     private final String id;
     private final Categoria categoria;
     private final String descrizione;
-    private final LocalDateTime dataInvio = LocalDateTime.now();
+    private final LocalDateTime dataOraInvio = LocalDateTime.now();
     private StatoSegnalazione stato = StatoSegnalazione.INVIATA;
     private String motivazioneRespingimento;
-    private LocalDateTime dataUltimoAggiornamento = dataInvio;
+    private LocalDateTime dataUltimoAggiornamento = dataOraInvio;
     private final TrattoStradale tratto;
     private final Cittadino autore;
 
@@ -30,4 +30,5 @@ public class Segnalazione {
     public StatoSegnalazione getStato() { return stato; }
     public TrattoStradale getTratto() { return tratto; }
     public Cittadino getAutore() { return autore; }
+    public LocalDateTime getDataOraInvio() { return dataOraInvio; }
 }
